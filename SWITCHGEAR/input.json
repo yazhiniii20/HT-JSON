@@ -1,0 +1,80 @@
+[
+    {
+      "FieldId": "REQ_NOTREQ",
+      "label": "",
+      "Options": "Required/Not-Required",
+      "InputType": "RADIOBUTTON",
+      "DefaultValue": "",
+      "GroupName": "Required/NotRequired"
+    },
+    {
+      "FieldId": "REQ_NOTREQ_Req",
+      "label": "Equipments",
+      "Options": "RMU/DT/LT-Panel",
+      "InputType": "DROPDOWN",
+      "DefaultValue": "",
+      "Dependency" : "REQ_NOTREQ",
+      "DependencyValue" : "Required",
+      "GroupName": "Required/NotRequired"
+    },
+    {
+      "FieldId": "REQ_NOTREQ_Req_RMU",
+      "label": "RMU",
+      "Options": "Yes/No",
+      "InputType": "DROPDOWN",
+      "DefaultValue": "",
+      "Dependency" : "REQ_NOTREQ_Req",
+      "DependencyValue" : "RMU",
+      "GroupName": "Required/NotRequired"
+    },
+    {
+      "FieldId": "REQ_NOTREQ_Req_RMU_YES",
+      "label": "Switch No",
+      "Options": "1/2/3/4/5/6/7/8",
+      "InputType": "DROPDOWN",
+      "DefaultValue": "",
+      "Dependency" : "REQ_NOTREQ_Req_RMU",
+      "DependencyValue" : "Yes",
+      "GroupName": "Required/NotRequired"
+    },
+      {
+      "FieldId": "REQ_NOTREQ_Req_DT",
+      "label": "DT",
+      "Options": "Yes/No",
+      "InputType": "DROPDOWN",
+      "DefaultValue": "",
+      "Dependency" : "REQ_NOTREQ_Req",
+      "DependencyValue" : "DT",
+      "GroupName": "Required/NotRequired"
+    },
+    {
+      "FieldId": "REQ_NOTREQ_Req_DT_YES",
+      "label": "Switch No",
+      "Options": "1/2/3/4/5/6/7/8",
+      "InputType": "DROPDOWN",
+      "DefaultValue": "",
+      "Dependency" : "REQ_NOTREQ_Req_DT",
+      "DependencyValue" : "Yes",
+      "GroupName": "Required/NotRequired"
+    },
+    {
+      "FieldId": "REQ_NOTREQ_Req_LT-PANEL",
+      "label": "LT-Panel",
+      "Options": "Yes/No",
+      "InputType": "DROPDOWN",
+      "DefaultValue": "",
+      "Dependency" : "REQ_NOTREQ_Req",
+      "DependencyValue" : "LT-Panel",
+      "GroupName": "Required/NotRequired"
+    },
+    {
+      "FieldId": "REQ_NOTREQ_Req_LT-Panel_YES",
+      "label": "Switch No",
+      "Options": "1/2/3/4/5/6/7/8",
+      "InputType": "DROPDOWN",
+      "DefaultValue": "",
+      "Dependency" : "REQ_NOTREQ_Req_LT-Panel",
+      "DependencyValue" : "Yes",
+      "GroupName": "Required/NotRequired"
+    }
+  ]
